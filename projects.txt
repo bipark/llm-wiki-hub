@@ -8,3 +8,4 @@
 # ~/projects/lidar-monitor
 
 ~/GitHub/camera_measurement_system
+~/GitHub/ios-hid-keyboard
